@@ -33,7 +33,7 @@ export default function App() {
 
   useEffect(() => {
     const title = document.title
-    const vis = () => { document.title = document.hidden ? 'Lid’s still open' : title }
+    const vis = () => { document.title = document.hidden ? 'Kiran Dahal' : title }
     const typing = (e) => /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)
     const down = (e) => {
       if (e.key === 'Escape') return ui().set({ terminal: false, quick: false })

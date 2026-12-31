@@ -32,10 +32,10 @@ export const ICE = '#59cdf5'
 
 export const keyFacts = {
   K: ['Knowledge', 'Always curious, always learning, and never running out of things I want to understand.'],
-  I: ['Intelligence', 'My projects put models to work: reading documents, watching roads and sorting complaints.'],
+  I: ['Intelligence', 'Think critically and use creativity to solve problems.'],
   R: ['Research', 'I want to do AI research that ends up in people’s hands, not only in papers.'],
   A: ['Automation', 'I love automation. If a task is boring and keeps repeating, I’d rather teach a machine to do it.'],
-  N: ['Networking', 'I worked with learners and internal teams at ING Skill Academy, and won Best Project at the SIERA Showcase.'],
+  N: ['Networking', 'Build meaningful connections and grow through collaboration.'],
 }
 
 // charge: how full the battery is once this one is plugged in. The last 20% is kept for what comes next.
@@ -66,7 +66,7 @@ export const projects = [
     problem: 'Air quality across the valley shifts by the hour, and a raw AQI number does not tell you what to do about it.',
     built: 'A real-time monitoring system. AQI data streams through Kafka into a multi-cloud lakehouse managed with Airflow. A RAG chatbot turns it into personal health advisories, beside a live dashboard.',
     stack: ['Kafka', 'Airflow', 'Lakehouse', 'RAG', 'Azure', 'Docker'],
-    link: null,
+    link: 'https://github.com/kirandahal63/Saans',
   },
   {
     id: 'opspilot', name: 'OpsPilot', kind: 'Automation',

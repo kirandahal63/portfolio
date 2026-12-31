@@ -16,7 +16,7 @@ function Project({ id, side, demo, children }) {
           </div>
           <ul className="stack" aria-label="Tools used">{p.stack.map((s) => <li key={s}>{s}</li>)}</ul>
           <div className="demo" data-see="demo">{children}<p className="hint">{demo}</p></div>
-          {p.link && <a className="code" href={p.link}>View code on GitHub</a>}
+          {p.link && <a className="code" href={p.link}>View Project</a>}
         </article>
       </div>
     </section>

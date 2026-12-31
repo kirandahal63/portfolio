@@ -103,7 +103,7 @@ export function QuickView() {
           <button className="btn dark" onClick={close}>Close</button>
         </header>
         <h3>Projects</h3>
-        {projects.map((p) => <article key={p.id}><h4>{p.name}</h4><div><p><b>{p.one}</b></p><p>{p.built}</p><p>{p.stack.join(', ')}</p>{p.link && <a href={p.link}>View code on GitHub</a>}</div></article>)}
+        {projects.map((p) => <article key={p.id}><h4>{p.name}</h4><div><p><b>{p.one}</b></p><p>{p.built}</p><p>{p.stack.join(', ')}</p>{p.link && <a href={p.link}>View Project</a>}</div></article>)}
         {alsoBuilt.map(([n, d]) => <article key={n}><h4>{n}</h4><p>{d}</p></article>)}
         <h3>Experience and education</h3>
         {[...experience].reverse().map((e) => <article key={e.what}><h4>{e.when}</h4><div><p><b>{e.what}</b>, {e.where}</p>{e.points && <ul>{e.points.map((x) => <li key={x}>{x}</li>)}</ul>}</div></article>)}
