@@ -13,7 +13,7 @@ export function Nav() {
       <ul>{items.map(([n, id, on]) => <li key={id} className={`n-${id}`}><button aria-current={on.includes(active) || undefined} onClick={() => goTo(id)}>{n}</button></li>)}</ul>
       <div className="tools">
         {machine && <button onClick={() => ui().set({ machine: false })}>Exit machine view</button>}
-        <button className="n-sound" aria-pressed={sound} onClick={() => ui().set({ sound: !sound })}>Sound {sound ? 'on' : 'off'}</button>
+        
         <button className="n-quick" onClick={() => ui().set({ quick: true })}>Quick view</button>
       </div>
     </nav>
